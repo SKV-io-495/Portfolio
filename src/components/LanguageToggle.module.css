@@ -24,13 +24,13 @@
 
 .button:hover {
   color: var(--text-primary);
-  text-shadow: 0 0 8px rgba(0, 242, 254, 0.5);
+  text-shadow: 0 0 8px rgba(16, 185, 129, 0.3);
 }
 
 .active {
   color: var(--accent-cyan);
   font-weight: 700;
-  text-shadow: 0 0 10px rgba(0, 242, 254, 0.6);
+  text-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
 }
 
 .divider {

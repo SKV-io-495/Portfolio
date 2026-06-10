@@ -33,7 +33,7 @@
   height: 5px;
   background: var(--accent-cyan);
   border-radius: 50%;
-  box-shadow: 0 0 8px var(--accent-cyan);
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.4);
 }
 
 .heroFlex {
@@ -49,9 +49,9 @@
 
 .avatar {
   border-radius: 50%;
-  border: 2px solid rgba(0, 242, 254, 0.2);
+  border: 2px solid rgba(16, 185, 129, 0.2);
   padding: 4px;
-  background: rgba(13, 20, 37, 0.6);
+  background: rgba(18, 26, 22, 0.6);
   object-fit: cover;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
   transition: all 0.3s ease;
@@ -70,7 +70,7 @@
   height: 14px;
   background: #10b981;
   border-radius: 50%;
-  border: 2px solid #0b0f19;
+  border: 2px solid #080c0a;
   box-shadow: 0 0 8px #10b981;
 }
 
@@ -224,7 +224,7 @@
 }
 
 .resumeBtn:hover {
-  background: rgba(0, 242, 254, 0.08);
+  background: rgba(16, 185, 129, 0.08);
   border-color: var(--accent-cyan);
   color: var(--accent-cyan);
 }
