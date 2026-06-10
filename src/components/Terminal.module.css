@@ -1,0 +1,126 @@
+.terminal {
+  display: flex;
+  flex-direction: column;
+  background: #090c15;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  height: 380px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  cursor: text;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  background: #111625;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 10px 16px;
+  position: relative;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  position: absolute;
+  left: 16px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.red {
+  background: #ff5f56;
+}
+
+.yellow {
+  background: #ffbd2e;
+}
+
+.green {
+  background: #27c93f;
+}
+
+.title {
+  width: 100%;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  user-select: none;
+}
+
+.body {
+  padding: 16px;
+  overflow-y: auto;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  line-height: 1.4;
+  color: #38bdf8; /* cyber cyan tint default output */
+}
+
+.line {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.lineInput {
+  color: #f8fafc;
+  font-weight: 500;
+}
+
+.lineOutput {
+  color: #e2e8f0;
+}
+
+.lineError {
+  color: #f87171;
+}
+
+.inputArea {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.prompt {
+  color: #a855f7; /* Purple prompt */
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.inputField {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f8fafc;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  flex-grow: 1;
+  caret-color: var(--accent-cyan);
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.cursor {
+  color: var(--accent-cyan);
+  animation: blink 1s step-end infinite;
+  font-size: 0.9rem;
+}

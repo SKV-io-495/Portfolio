@@ -1,0 +1,126 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+
+.categories {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.categoryBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.categoryTitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 2px;
+}
+
+.devopsColor {
+  color: var(--accent-cyan);
+}
+
+.backendColor {
+  color: #c084fc; /* purple-light */
+}
+
+.frontendColor {
+  color: #f472b6; /* pink-light */
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Category-specific Hover Colors and Glows */
+.devopsColor + .grid .item:hover {
+  background: rgba(0, 242, 254, 0.02);
+  border-color: rgba(0, 242, 254, 0.3);
+  color: var(--accent-cyan);
+  box-shadow: 0 0 12px rgba(0, 242, 254, 0.08);
+  transform: translateY(-1px);
+}
+
+.backendColor + .grid .item:hover {
+  background: rgba(168, 85, 247, 0.02);
+  border-color: rgba(168, 85, 247, 0.3);
+  color: #c084fc;
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.08);
+  transform: translateY(-1px);
+}
+
+.frontendColor + .grid .item:hover {
+  background: rgba(244, 114, 182, 0.02);
+  border-color: rgba(244, 114, 182, 0.3);
+  color: #f472b6;
+  box-shadow: 0 0 12px rgba(244, 114, 182, 0.08);
+  transform: translateY(-1px);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: inherit;
+  flex-shrink: 0;
+  opacity: 0.65;
+  transition: all 0.3s ease;
+}
+
+.iconWrapper svg {
+  width: 100%;
+  height: 100%;
+}
+
+.item:hover .iconWrapper {
+  opacity: 1;
+  transform: scale(1.15);
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  background: currentColor;
+  border-radius: 50%;
+  opacity: 0.5;
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
